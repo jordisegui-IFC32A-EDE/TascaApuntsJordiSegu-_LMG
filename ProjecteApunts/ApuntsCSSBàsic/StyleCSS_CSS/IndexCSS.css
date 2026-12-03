@@ -1,0 +1,25 @@
+.miClasse {
+    background-color: yellow;
+}
+#Benvinguts{
+    color: red;
+    width: 200px;
+    margin-right: 1%;
+}
+#Div1{
+    width: 100px;
+    height: 200px;
+    overflow: auto;
+}
+#Div2{
+    width: 100px;
+    height: 200px;
+    overflow: auto;
+}
+.Flexbox{
+    justify-content: center;
+}
+
+.F1o{
+    
+}

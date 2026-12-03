@@ -1,0 +1,42 @@
+* {
+    color:lightgray;
+    margin: 0%;
+    padding: min(1%, 4px);
+}
+
+body{
+    background-color:indigo;
+}
+nav{
+    color: white;
+    background-color:blueviolet;
+    margin: 1%;
+    padding: 1%;
+}
+div{
+    position: relative;
+}
+
+ul{
+    padding-left: 5%;
+}
+
+h1{
+    color: black;
+}
+
+.Flexbox{
+    display: flex;
+    flex-direction: row;
+}
+
+.Descripcio{
+    color:black;
+    background-color: aquamarine;
+    margin: 1%;
+    padding: 1%;
+}
+
+@media screen {
+    
+}
